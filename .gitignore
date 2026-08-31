@@ -1,0 +1,9 @@
+Ubuntu环境与运行命令.md
+
+exps/
+
+__pycache__/
+*.pyc
+
+.vscode/
+.idea/
